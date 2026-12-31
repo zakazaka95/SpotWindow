@@ -1,0 +1,25 @@
+{
+  "checks": [
+    "constructor and storage",
+    "return and readback equality for every write",
+    "wrong actor rejected without mutation",
+    "callback serialization",
+    "captured validator accepts matching evidence",
+    "altered binding rejected",
+    "failed leader rejected",
+    "incomplete validator evidence rejected"
+  ],
+  "contract": "SpotWindow",
+  "fixture_sha256": "badb4945963c26945565b84da4641d97ba3f599522a8639d7dee56868b366250",
+  "genlayer_test": "0.30.2",
+  "runner_header": "# { \"Depends\": \"py-genlayer:kzybg95x1gn21dw72m7hyg0maaap04n4nx55j9yt6fkdqxtz6bz0\" }",
+  "runner_release": "v0.6.0-rc20",
+  "scope": "Offline GenLayer Direct Mode. Controlled classifications, no chain transactions.",
+  "source_sha256": "fa6aeb70de54be4c795615e22790b530426ec1cad0cccf294614b6f6aeed5033",
+  "status": "RELEASED",
+  "steps": [
+    "register_reel",
+    "attest",
+    "release"
+  ]
+}

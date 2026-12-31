@@ -1,0 +1,455 @@
+{
+  "name": "SpotWindow",
+  "sourceSha256": "fa6aeb70de54be4c795615e22790b530426ec1cad0cccf294614b6f6aeed5033",
+  "fixtureSha256": "badb4945963c26945565b84da4641d97ba3f599522a8639d7dee56868b366250",
+  "chainId": 61997,
+  "transactions": {
+    "deployment": {
+      "hash": "0x4a12de8e356c9c4fc11732946956b7974355c385cbfd76d9d2602371915bbe35",
+      "successful": true,
+      "status": "FINALIZED",
+      "explorerUrl": "https://explorer-studio-dev.genlayer.com/tx/0x4a12de8e356c9c4fc11732946956b7974355c385cbfd76d9d2602371915bbe35",
+      "consensusAccepted": true,
+      "consensusOutcome": "accepted",
+      "consensusResult": "MAJORITY_AGREE",
+      "executionResult": "FINISHED_WITH_RETURN",
+      "sender": "0x498007c90b0bf5E774e8D2FE8B8c323b69Ec74f1",
+      "recipient": "0xd8688214b152a2E5FB573FF186157824945e81f2",
+      "value": "0",
+      "leaderOnly": false,
+      "initialValidators": 5,
+      "createdAt": "2026-12-31T07:24:30.695216+00:00"
+    },
+    "step-1-register_reel": {
+      "hash": "0x60920cae871cda6f61b807edd88c8cf1aa9b543cd87798b44eed89b77645c553",
+      "successful": true,
+      "status": "FINALIZED",
+      "explorerUrl": "https://explorer-studio-dev.genlayer.com/tx/0x60920cae871cda6f61b807edd88c8cf1aa9b543cd87798b44eed89b77645c553",
+      "consensusAccepted": true,
+      "consensusOutcome": "accepted",
+      "consensusResult": "MAJORITY_AGREE",
+      "executionResult": "FINISHED_WITH_RETURN",
+      "sender": "0x498007c90b0bf5E774e8D2FE8B8c323b69Ec74f1",
+      "recipient": "0xd8688214b152a2E5FB573FF186157824945e81f2",
+      "value": "0",
+      "leaderOnly": false,
+      "initialValidators": 5,
+      "createdAt": "2026-12-31T07:25:03.119877+00:00"
+    },
+    "step-2-attest": {
+      "hash": "0x08697ac0a39c15a95d5c2efb743a63542acfc9a7caf51346ab67c6ec1e34a132",
+      "successful": true,
+      "status": "FINALIZED",
+      "explorerUrl": "https://explorer-studio-dev.genlayer.com/tx/0x08697ac0a39c15a95d5c2efb743a63542acfc9a7caf51346ab67c6ec1e34a132",
+      "consensusAccepted": true,
+      "consensusOutcome": "accepted",
+      "consensusResult": "MAJORITY_AGREE",
+      "executionResult": "FINISHED_WITH_RETURN",
+      "sender": "0x16b54e21F9bD5FaDd96d221E172F98742CE8B14d",
+      "recipient": "0xd8688214b152a2E5FB573FF186157824945e81f2",
+      "value": "0",
+      "leaderOnly": false,
+      "initialValidators": 5,
+      "createdAt": "2026-12-31T07:25:37.282556+00:00"
+    },
+    "step-3-release": {
+      "hash": "0xe2b3db042882b1cf4c41ca558d597624f385b760528056a7c24dc5d8fb61d608",
+      "successful": true,
+      "status": "FINALIZED",
+      "explorerUrl": "https://explorer-studio-dev.genlayer.com/tx/0xe2b3db042882b1cf4c41ca558d597624f385b760528056a7c24dc5d8fb61d608",
+      "consensusAccepted": true,
+      "consensusOutcome": "accepted",
+      "consensusResult": "MAJORITY_AGREE",
+      "executionResult": "FINISHED_WITH_RETURN",
+      "sender": "0x498007c90b0bf5E774e8D2FE8B8c323b69Ec74f1",
+      "recipient": "0xd8688214b152a2E5FB573FF186157824945e81f2",
+      "value": "0",
+      "leaderOnly": false,
+      "initialValidators": 5,
+      "createdAt": "2026-12-31T07:26:21.649185+00:00"
+    }
+  },
+  "steps": [
+    {
+      "key": "step-1-register_reel",
+      "actor": "owner",
+      "method": "register_reel",
+      "arguments": [
+        "0x16b54e21F9bD5FaDd96d221E172F98742CE8B14d",
+        "{\"clips\":[{\"seconds\":12,\"script\":\"Buy Sun Mill coffee today. Use our sponsor code for a discount.\"},{\"seconds\":30,\"script\":\"Today in local history we follow the river from the hills to the old bridge.\"},{\"seconds\":30,\"script\":\"The town library opens at nine and closes at six on weekdays.\"},{\"seconds\":9,\"script\":\"Our sponsor Pine Books offers half price this week. Buy now.\"}],\"window\":30,\"limit\":15}"
+      ],
+      "readback": {
+        "locked": {
+          "chain": 61997,
+          "contract": "0xd8688214b152a2e5fb573ff186157824945e81f2",
+          "id": 0,
+          "owner": "0x498007c90b0bf5e774e8d2fe8b8c323b69ec74f1",
+          "peer": "0x16b54e21f9bd5fadd96d221e172f98742ce8b14d",
+          "reel": {
+            "clips": [
+              {
+                "script": "Buy Sun Mill coffee today. Use our sponsor code for a discount.",
+                "seconds": 12
+              },
+              {
+                "script": "Today in local history we follow the river from the hills to the old bridge.",
+                "seconds": 30
+              },
+              {
+                "script": "The town library opens at nine and closes at six on weekdays.",
+                "seconds": 30
+              },
+              {
+                "script": "Our sponsor Pine Books offers half price this week. Buy now.",
+                "seconds": 9
+              }
+            ],
+            "limit": 15,
+            "window": 30
+          },
+          "schema": "SpotWindow/1"
+        },
+        "reel_hash": "af07ea6fd7c61ae9364d0e16a6c6f41d2a90b778ad87ec3657355c191597ec2d",
+        "status": "FILED"
+      }
+    },
+    {
+      "key": "step-2-attest",
+      "actor": "peer",
+      "method": "attest",
+      "arguments": [
+        0,
+        "af07ea6fd7c61ae9364d0e16a6c6f41d2a90b778ad87ec3657355c191597ec2d"
+      ],
+      "readback": {
+        "assessment": {
+          "ballot": {
+            "binding": "af07ea6fd7c61ae9364d0e16a6c6f41d2a90b778ad87ec3657355c191597ec2d",
+            "labels": {
+              "C0": "PROMO",
+              "C1": "STORY",
+              "C2": "STORY",
+              "C3": "PROMO"
+            },
+            "prompt_bytes": 935,
+            "prompt_sha256": "97edbfcb39186eb06b982b665b1585e44ea23f2cae7d28fafba9f826b1012138"
+          },
+          "original": {
+            "decision": "OVER",
+            "maximum_peak": {
+              "end_unwrapped": 93,
+              "seconds": 21,
+              "start": 63
+            },
+            "minimum_peak": {
+              "end_unwrapped": 93,
+              "seconds": 21,
+              "start": 63
+            },
+            "order": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "period": 81
+          }
+        },
+        "assessment_hash": "25aee1c34f9f6ba446a88effd9ba79a1962f1cfe51c29ddbdb22ce77a56f55d2",
+        "locked": {
+          "chain": 61997,
+          "contract": "0xd8688214b152a2e5fb573ff186157824945e81f2",
+          "id": 0,
+          "owner": "0x498007c90b0bf5e774e8d2fe8b8c323b69ec74f1",
+          "peer": "0x16b54e21f9bd5fadd96d221e172f98742ce8b14d",
+          "reel": {
+            "clips": [
+              {
+                "script": "Buy Sun Mill coffee today. Use our sponsor code for a discount.",
+                "seconds": 12
+              },
+              {
+                "script": "Today in local history we follow the river from the hills to the old bridge.",
+                "seconds": 30
+              },
+              {
+                "script": "The town library opens at nine and closes at six on weekdays.",
+                "seconds": 30
+              },
+              {
+                "script": "Our sponsor Pine Books offers half price this week. Buy now.",
+                "seconds": 9
+              }
+            ],
+            "limit": 15,
+            "window": 30
+          },
+          "schema": "SpotWindow/1"
+        },
+        "reel_hash": "af07ea6fd7c61ae9364d0e16a6c6f41d2a90b778ad87ec3657355c191597ec2d",
+        "status": "ASSESSED"
+      }
+    },
+    {
+      "key": "step-3-release",
+      "actor": "owner",
+      "method": "release",
+      "arguments": [
+        0,
+        "25aee1c34f9f6ba446a88effd9ba79a1962f1cfe51c29ddbdb22ce77a56f55d2",
+        "[0,1,3,2]"
+      ],
+      "readback": {
+        "assessment": {
+          "ballot": {
+            "binding": "af07ea6fd7c61ae9364d0e16a6c6f41d2a90b778ad87ec3657355c191597ec2d",
+            "labels": {
+              "C0": "PROMO",
+              "C1": "STORY",
+              "C2": "STORY",
+              "C3": "PROMO"
+            },
+            "prompt_bytes": 935,
+            "prompt_sha256": "97edbfcb39186eb06b982b665b1585e44ea23f2cae7d28fafba9f826b1012138"
+          },
+          "original": {
+            "decision": "OVER",
+            "maximum_peak": {
+              "end_unwrapped": 93,
+              "seconds": 21,
+              "start": 63
+            },
+            "minimum_peak": {
+              "end_unwrapped": 93,
+              "seconds": 21,
+              "start": 63
+            },
+            "order": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "period": 81
+          }
+        },
+        "assessment_hash": "25aee1c34f9f6ba446a88effd9ba79a1962f1cfe51c29ddbdb22ce77a56f55d2",
+        "locked": {
+          "chain": 61997,
+          "contract": "0xd8688214b152a2e5fb573ff186157824945e81f2",
+          "id": 0,
+          "owner": "0x498007c90b0bf5e774e8d2fe8b8c323b69ec74f1",
+          "peer": "0x16b54e21f9bd5fadd96d221e172f98742ce8b14d",
+          "reel": {
+            "clips": [
+              {
+                "script": "Buy Sun Mill coffee today. Use our sponsor code for a discount.",
+                "seconds": 12
+              },
+              {
+                "script": "Today in local history we follow the river from the hills to the old bridge.",
+                "seconds": 30
+              },
+              {
+                "script": "The town library opens at nine and closes at six on weekdays.",
+                "seconds": 30
+              },
+              {
+                "script": "Our sponsor Pine Books offers half price this week. Buy now.",
+                "seconds": 9
+              }
+            ],
+            "limit": 15,
+            "window": 30
+          },
+          "schema": "SpotWindow/1"
+        },
+        "reel_hash": "af07ea6fd7c61ae9364d0e16a6c6f41d2a90b778ad87ec3657355c191597ec2d",
+        "release": {
+          "decision": "CLEAR",
+          "layout_hash": "008260b58c24f845aa8d56d7300c34abc3d17c4b1a9604ea068370753695697b",
+          "maximum_peak": {
+            "end_unwrapped": 30,
+            "seconds": 12,
+            "start": 0
+          },
+          "minimum_peak": {
+            "end_unwrapped": 30,
+            "seconds": 12,
+            "start": 0
+          },
+          "order": [
+            0,
+            1,
+            3,
+            2
+          ],
+          "period": 81
+        },
+        "status": "RELEASED"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "method": "preview",
+      "arguments": [
+        0,
+        "[0,1,3,2]"
+      ],
+      "readback": {
+        "decision": "CLEAR",
+        "layout_hash": "008260b58c24f845aa8d56d7300c34abc3d17c4b1a9604ea068370753695697b",
+        "maximum_peak": {
+          "end_unwrapped": 30,
+          "seconds": 12,
+          "start": 0
+        },
+        "minimum_peak": {
+          "end_unwrapped": 30,
+          "seconds": 12,
+          "start": 0
+        },
+        "order": [
+          0,
+          1,
+          3,
+          2
+        ],
+        "period": 81
+      }
+    },
+    {
+      "method": "playlist",
+      "arguments": [
+        0,
+        "008260b58c24f845aa8d56d7300c34abc3d17c4b1a9604ea068370753695697b"
+      ],
+      "readback": [
+        {
+          "script": "Buy Sun Mill coffee today. Use our sponsor code for a discount.",
+          "seconds": 12
+        },
+        {
+          "script": "Today in local history we follow the river from the hills to the old bridge.",
+          "seconds": 30
+        },
+        {
+          "script": "Our sponsor Pine Books offers half price this week. Buy now.",
+          "seconds": 9
+        },
+        {
+          "script": "The town library opens at nine and closes at six on weekdays.",
+          "seconds": 30
+        }
+      ]
+    }
+  ],
+  "state": "VERIFIED",
+  "actors": {
+    "owner": "0x498007c90b0bf5E774e8D2FE8B8c323b69Ec74f1",
+    "peer": "0x16b54e21F9bD5FaDd96d221E172F98742CE8B14d"
+  },
+  "contractAddress": "0xd8688214b152a2E5FB573FF186157824945e81f2",
+  "contractUrl": "https://explorer-studio-dev.genlayer.com/address/0xd8688214b152a2E5FB573FF186157824945e81f2",
+  "deployedSourceRawSha256": "fa6aeb70de54be4c795615e22790b530426ec1cad0cccf294614b6f6aeed5033",
+  "deployedSourceNormalizedSha256": "3c0c40ac84030810d7cbc22836c645a05c3a5b6adc4a6aa03c1bedf23a0e14ee",
+  "sourceByteIdentical": true,
+  "matchingDeployedSource": true,
+  "testnetOnly": true,
+  "network": "GenLayer Studio Devnet",
+  "transactionValue": "0",
+  "view": "get_reel",
+  "finalState": {
+    "assessment": {
+      "ballot": {
+        "binding": "af07ea6fd7c61ae9364d0e16a6c6f41d2a90b778ad87ec3657355c191597ec2d",
+        "labels": {
+          "C0": "PROMO",
+          "C1": "STORY",
+          "C2": "STORY",
+          "C3": "PROMO"
+        },
+        "prompt_bytes": 935,
+        "prompt_sha256": "97edbfcb39186eb06b982b665b1585e44ea23f2cae7d28fafba9f826b1012138"
+      },
+      "original": {
+        "decision": "OVER",
+        "maximum_peak": {
+          "end_unwrapped": 93,
+          "seconds": 21,
+          "start": 63
+        },
+        "minimum_peak": {
+          "end_unwrapped": 93,
+          "seconds": 21,
+          "start": 63
+        },
+        "order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "period": 81
+      }
+    },
+    "assessment_hash": "25aee1c34f9f6ba446a88effd9ba79a1962f1cfe51c29ddbdb22ce77a56f55d2",
+    "locked": {
+      "chain": 61997,
+      "contract": "0xd8688214b152a2e5fb573ff186157824945e81f2",
+      "id": 0,
+      "owner": "0x498007c90b0bf5e774e8d2fe8b8c323b69ec74f1",
+      "peer": "0x16b54e21f9bd5fadd96d221e172f98742ce8b14d",
+      "reel": {
+        "clips": [
+          {
+            "script": "Buy Sun Mill coffee today. Use our sponsor code for a discount.",
+            "seconds": 12
+          },
+          {
+            "script": "Today in local history we follow the river from the hills to the old bridge.",
+            "seconds": 30
+          },
+          {
+            "script": "The town library opens at nine and closes at six on weekdays.",
+            "seconds": 30
+          },
+          {
+            "script": "Our sponsor Pine Books offers half price this week. Buy now.",
+            "seconds": 9
+          }
+        ],
+        "limit": 15,
+        "window": 30
+      },
+      "schema": "SpotWindow/1"
+    },
+    "reel_hash": "af07ea6fd7c61ae9364d0e16a6c6f41d2a90b778ad87ec3657355c191597ec2d",
+    "release": {
+      "decision": "CLEAR",
+      "layout_hash": "008260b58c24f845aa8d56d7300c34abc3d17c4b1a9604ea068370753695697b",
+      "maximum_peak": {
+        "end_unwrapped": 30,
+        "seconds": 12,
+        "start": 0
+      },
+      "minimum_peak": {
+        "end_unwrapped": 30,
+        "seconds": 12,
+        "start": 0
+      },
+      "order": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "period": 81
+    },
+    "status": "RELEASED"
+  },
+  "demo": "Public synthetic case 0. Contract calls use only the listed inputs. Consensus labels and states were read from Studio.",
+  "basicPathSuccessful": true,
+  "verifiedAt": "2026-12-31T07:27:13.720Z"
+}

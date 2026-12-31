@@ -1,0 +1,27 @@
+{
+  "contract": "SpotWindow",
+  "failures": 0,
+  "passed": 11,
+  "scope": "Local unit tests with deterministic model fixtures",
+  "sha256": {
+    "SpotWindow.py": "fa6aeb70de54be4c795615e22790b530426ec1cad0cccf294614b6f6aeed5033",
+    "check_tests.py": "2b9a74cc8798e9cec179e3352bafb9692a0d6d1194089b427635c790eb3c699d",
+    "example.json": "badb4945963c26945565b84da4641d97ba3f599522a8639d7dee56868b366250",
+    "local_demo.py": "3c65db43afe73539e73a9f669a33df02a2f90a99c210d3b97afe705769d2eed6",
+    "test_contract.py": "9eaba0859597daf5622631e3d7758e817f1c26b26faeed0fd978336d07a3308f"
+  },
+  "skips": 0,
+  "tests": [
+    "test_contract.SpotWindowTests.test_complete_prompt_or_reject_before_model_call",
+    "test_contract.SpotWindowTests.test_every_short_reel_against_expanded_clock",
+    "test_contract.SpotWindowTests.test_exact_boundary_and_multiple_periods",
+    "test_contract.SpotWindowTests.test_malformed_and_missing_ballots_never_commit",
+    "test_contract.SpotWindowTests.test_maximum_scripts_and_window",
+    "test_contract.SpotWindowTests.test_release_requires_owner_and_full_permutation",
+    "test_contract.SpotWindowTests.test_reproducible_walkthrough",
+    "test_contract.SpotWindowTests.test_seam_is_included_and_reorder_costs_no_new_vote",
+    "test_contract.SpotWindowTests.test_uncertain_only_blocks_when_it_matters",
+    "test_contract.SpotWindowTests.test_validator_rebuilds_labels_and_commitment",
+    "test_contract.SpotWindowTests.test_zero_duration_and_out_of_range_limit"
+  ]
+}
